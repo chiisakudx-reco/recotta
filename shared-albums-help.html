@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共有アルバムで困ったとき — レコった。</title>
+<style>
+  :root {
+    --bg: #fffdf2;
+    --card: #fff6c2;
+    --text: #302f29;
+    --muted: #585439;
+    --accent: #f58c88;
+    --line: #e9e2b8;
+    --head: #ffea35;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #29281f;
+      --card: #343327;
+      --text: #f2efdc;
+      --muted: #c9c3a0;
+      --accent: #f58c88;
+      --line: #4a4836;
+      --head: #d8c454;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    -webkit-text-size-adjust: 100%;
+  }
+  header {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 0 20px;
+    border-bottom: 4px solid var(--head);
+  }
+  .app { font-size: 0.95rem; color: var(--muted); letter-spacing: 0.08em; margin: 0 0 4px; }
+  h1 { font-size: 1.7rem; margin: 0; }
+  .meta { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 0 80px; }
+  section { margin: 0 0 36px; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 0 0 12px;
+    padding: 0 0 6px;
+    border-bottom: 2px solid var(--line);
+  }
+  h3 { font-size: 1rem; margin: 16px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 1.4em; }
+  li { margin: 0 0 4px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid var(--line); }
+  th { background: var(--card); }
+  .note { background: var(--card); border-radius: 0; padding: 12px 14px; }
+  a { color: var(--accent); }
+  footer { max-width: 720px; margin: 0 auto; padding: 0 0 40px; font-size: 0.85rem; color: var(--muted); }
+  .btn { display: inline-block; background: var(--head); color: #302f29; font-weight: 700; text-decoration: none; padding: 14px 22px; margin: 4px 0 12px; }
+  .btn:hover { filter: brightness(0.95); }
+  ol.terms { padding-left: 1.6em; }
+  ol.terms li { margin: 0 0 12px; }
+</style>
+</head>
+<body>
+<header>
+  <p class="app">レコった。</p>
+  <h1>共有アルバムで困ったとき</h1>
+  <p class="meta">いやな思いをしたとき、困ったときにできること</p>
+</header>
+<main>
+  <section>
+    <h2>アプリの中でできること</h2>
+    <ul>
+      <li><strong>通報する</strong>（参加している人）：素材の︙から。その素材はあなたの画面から見えなくなり、ホストに理由が届きます。誰が通報したかは表示されません。</li>
+      <li><strong>通報への対応</strong>（ホスト）：アルバムの上に「通報が○件あります」と出ます。押すと、素材ごとに「消す」か「そのままにする」を選べます。</li>
+      <li><strong>ブロック</strong>：その人が追加したものを、どの共有アルバムでも見えなくし、その人からの招待を受け付けません。ホストが参加者をブロックすると、その人をアルバムから外します。参加者がホストをブロックすると、そのアルバムから抜けます。相手には知らされません。解除は、共有アルバムの画面を「共有先一覧」にした一番下の「ブロックした人」からできます。</li>
+      <li><strong>外す</strong>（ホスト）：「○○と共有中」を押し、参加者の横の［外す］から。その人はアルバムを見られなくなり、その人が追加したものも消えます。</li>
+      <li><strong>招待を取り消す</strong>（ホスト）：宛先を間違えたときは、「○○と共有中」（または「招待中」）を押し、「招待中：…」の横の［取り消す］から。</li>
+      <li><strong>抜ける・閉じる</strong>：参加者は︙から「抜ける」、ホストは「共有アルバムを閉じる」で、アルバムごと全員の側から消せます。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>運営にできること・できないこと</h2>
+    <p>共有アルバムの中身は、ホストのiCloudに保存されます。運営は中身を見ることも、消すこともできません。アプリの使い方についてのご質問は、下のフォームで受け付けます。</p>
+    <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScUltcxQvjYkG9A_xAgw7PJZykITGh6yVcvZ8UccYYurHgxhA/viewform" rel="noopener">お問い合わせフォームを開く</a></p>
+  </section>
+
+  <section>
+    <h2>公的な相談窓口の例</h2>
+    <p class="note"><strong>身の危険があるときは、すぐに110番へ。</strong></p>
+    <p>そのほかは、内容に合わせてご自身で選んでください（受付時間などは各窓口のページでご確認ください）。</p>
+    <ul>
+      <li>警察への相談（緊急でないとき・#9110）：<a href="https://www.npa.go.jp/bureau/cyber/soudan.html" rel="noopener">警察庁 サイバー事案に関する相談・通報窓口</a></li>
+      <li>いやがらせ・プライバシー・名誉の侵害：<a href="https://www.moj.go.jp/JINKEN/index_soudan.html" rel="noopener">法務省 人権相談</a></li>
+      <li>写真や動画がインターネットに広まってしまったとき：<a href="https://ihaho.jp/" rel="noopener">違法・有害情報相談センター（総務省の支援事業）</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>規約と情報の扱い</h2>
+    <p><a href="terms.html">共有アルバムの利用規約</a>　<a href="privacy.html#shared-albums">プライバシーポリシー（共有アルバム）</a></p>
+  </section>
+</main>
+<footer><a href="./">サポートページ</a>　<a href="privacy.html">プライバシーポリシー</a>　© chiisakudx</footer>
+</body>
+</html>
